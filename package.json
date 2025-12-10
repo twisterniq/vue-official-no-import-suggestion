@@ -1,5 +1,5 @@
 {
-  "name": "vue-template-ref-unused",
+  "name": "vue-official-no-import-suggestion",
   "version": "0.0.0",
   "private": true,
   "type": "module",
